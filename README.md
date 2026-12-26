@@ -12,8 +12,6 @@ Photo d'un produit → **Gemini Vision** l'identifie → **Shopify UCP** trouve 
 └── ios/         # App SwiftUI Login + Cart (Phase 2+, voir ios/README.md)
 ```
 
-Plan complet : [HACKATHON_PLAN.md](./HACKATHON_PLAN.md)
-
 ---
 
 ## Prérequis
@@ -41,13 +39,10 @@ Le `.env` se met **à la racine du repo** (pas dans `backend/`).
 
 ```bash
 cd ..                  # revenir à la racine
-cp .env.example .env
 ```
 
 Ouvre `.env` et colle ta clé : `GEMINI_API_KEY=AIza...`
 **Laisse `UCP_AGENT_PROFILE_URL=` vide** (sinon la recherche UCP casse).
-
----
 
 ## Lancer l'app (à chaque fois)
 
